@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>مستلزمات المنزل | ANASS MARKET</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <div class="brand" aria-label="ANASS MARKET">ANASS MARKET</div>
+      <nav class="nav-actions" aria-label="التنقل الرئيسي">
+        <a href="#catalog-section" class="btn btn-gold">تسوّق</a>
+        <button type="button" class="btn" id="toggleAdminBtn" aria-expanded="false" aria-controls="adminPanel">إدارة</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>كل ما يحتاجه بيتك في مكان واحد</h1>
+      <p>اكتشف منتجات مختارة لمنزلك، ثم انتقل مباشرة إلى موقع المورّد لإتمام طلبك.</p>
+      <a href="#catalog-section" class="btn btn-gold">ابدأ التسوّق</a>
+
+      <div class="hero-buttons">
+        <button type="button" class="btn" id="quickSearchBtn">بحث سريع</button>
+        <button type="button" class="btn" id="featuredFilterBtn">منتجات مختارة</button>
+        <a href="#how-it-works" class="btn">روابط مباشرة للمورّد</a>
+        <a href="#whatsapp-section" class="btn">تواصل عبر واتساب</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="categoriesHeading">
+      <h2 class="section-title" id="categoriesHeading">تسوّق حسب القسم</h2>
+      <div class="grid-2" id="categoriesGrid"></div>
+    </section>
+
+    <section class="section" id="catalog-section" aria-labelledby="catalogHeading">
+      <h2 class="section-title" id="catalogHeading">كل المنتجات (<span id="productCount">0</span>)</h2>
+      <label for="searchInput" class="sr-only">ابحث عن منتج</label>
+      <input type="text" id="searchInput" class="search-input" placeholder="ابحث عن منتج..." autocomplete="off" />
+      <div class="filter-chips" id="categoryChips" role="group" aria-label="تصفية حسب القسم"></div>
+      <div class="grid-2" id="productsGrid"></div>
+    </section>
+
+    <section class="section" id="whatsapp-section" aria-labelledby="waHeading">
+      <h2 class="section-title" id="waHeading">تواصل معنا عبر واتساب</h2>
+      <p class="muted-text" style="margin-bottom: 12px;">هل لديك سؤال أو تبحث عن منتج معيّن؟ راسلنا مباشرة.</p>
+      <div id="whatsappActionArea"></div>
+    </section>
+
+    <section class="section" aria-labelledby="faqHeading">
+      <h2 class="section-title" id="faqHeading">أسئلة شائعة</h2>
+      <div class="faq-item">
+        <div class="faq-q">هل يبيع ANASS MARKET المنتجات مباشرة؟</div>
+        <div class="faq-a">لا. الموقع يعرض منتجات مختارة، ويتم الطلب والدفع والتوصيل عبر موقع المورّد.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">هل الأسعار نهائية؟</div>
+        <div class="faq-a">الأسعار المعروضة للاسترشاد وقد تتغيّر عند المورّد. السعر المعتمد هو المعروض في موقعه عند الطلب.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">من يتكفّل بالإرجاع والضمان؟</div>
+        <div class="faq-a">المورّد، وفق سياساته المعروضة في موقعه.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">كيف أتواصل معكم؟</div>
+        <div class="faq-a">عبر واتساب من قسم «تواصل معنا» في هذه الصفحة.</div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works" aria-labelledby="howHeading">
+      <h2 class="section-title" id="howHeading">كيف يعمل الموقع؟</h2>
+      <ol class="steps">
+        <li>اكتشف: ابحث أو تصفّح الأقسام واختر المنتج المناسب.</li>
+        <li>زُر المورّد: اضغط «زيارة موقع المورّد» لعرض المنتج على موقعه الرسمي.</li>
+        <li>أكمل طلبك: يتم الطلب والدفع والتوصيل مباشرة عبر موقع المورّد.</li>
+      </ol>
+      <div style="margin-top: 12px;">
+        <a href="#catalog-section" class="btn">← العودة إلى المنتجات</a>
+      </div>
+    </section>
+
+    <section class="section admin-panel" id="adminPanel" aria-labelledby="adminHeading">
+      <h2 class="section-title" id="adminHeading">إدارة المتجر (نسخة Affiliate موثقة)</h2>
+
+      <div class="card" style="margin-bottom: 14px;">
+        <div class="field">
+          <label for="waInput">رقم واتساب (مثال: 0612345678 أو 212612345678)</label>
+          <input type="text" id="waInput" inputmode="tel" placeholder="أدخل رقم واتساب فقط عند جاهزيته" autocomplete="off" />
+        </div>
+        <button type="button" class="btn btn-gold" id="saveWaBtn">حفظ رقم واتساب</button>
+        <p class="status-msg" id="waStatus" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="card" style="margin-bottom: 14px;">
+        <h3 class="card-subtitle">إضافة منتج أفلييت موثق (يتطلب رابط https موثق)</h3>
+        <div class="field">
+          <label for="prodTitle">اسم المنتج *</label>
+          <input type="text" id="prodTitle" maxlength="160" autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="prodCategory">القسم *</label>
+          <select id="prodCategory">
+            <option value="المطبخ">المطبخ</option>
+            <option value="التنظيف">التنظيف</option>
+            <option value="الأثاث">الأثاث</option>
+            <option value="الديكور">الديكور</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="prodUrl">رابط المنتج الموثق عند المورّد / برنامج الأفلييت (https://) *</label>
+          <input type="url" id="prodUrl" placeholder="https://..." inputmode="url" autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="prodBadge">وسم (اختياري، مثل: صنع في المغرب أو جديد)</label>
+          <input type="text" id="prodBadge" maxlength="50" autocomplete="off" />
+        </div>
+        <button type="button" class="btn btn-gold" id="addProdBtn">إضافة المنتج الموثق</button>
+        <p class="status-msg" id="addProdMsg" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="card">
+        <h3 class="card-subtitle">نسخة احتياطية للبيانات الحالية</h3>
+        <div class="admin-actions">
+          <button type="button" class="btn" id="downloadBackupBtn">تحميل نسخة احتياطية JSON</button>
+          <button type="button" class="btn" id="resetSeedBtn">استعادة النسخة الأساسية</button>
+        </div>
+        <pre id="backupPreview" style="margin-top: 10px;"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
