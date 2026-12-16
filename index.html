@@ -135,5 +135,21 @@
   </main>
 
   <script src="app.js" defer></script>
+  <script>
+    // إظهار أدوات الإدارة فقط عند فتح الرابط مع ?admin=1
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const isAdmin = params.get("admin") === "1";
+
+      const adminButton = document.getElementById("toggleAdminBtn");
+      const adminPanel = document.getElementById("adminPanel");
+
+      if (!isAdmin) {
+        if (adminButton) adminButton.hidden = true;
+        if (adminPanel) adminPanel.hidden = true;
+      }
+    })();
+  </script>
 </body>
 </html>
+
